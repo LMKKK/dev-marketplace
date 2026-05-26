@@ -1,0 +1,6 @@
+## dev-marketplace 初始化 - 2026-05-26
+
+- 仓库托管在 GitHub：<https://github.com/LMKKK/dev-marketplace>。
+- marketplace name：`dev-marketplace`。
+- 内置 plugin：`go-backend-guide`（含 `go-code-style` 与 `sql-rule` 两个 skill）。
+- 安装：`/plugin marketplace add LMKKK/dev-marketplace` → `/plugin install dev-marketplace@go-backend-guide`。

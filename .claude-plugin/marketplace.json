@@ -1,0 +1,14 @@
+{
+  "name": "dev-marketplace",
+  "description": "kkk 的 Claude Code dev 工具合集 marketplace",
+  "owner": {
+    "name": "kkk"
+  },
+  "plugins": [
+    {
+      "name": "go-backend-guide",
+      "source": "./plugins/go-backend-guide",
+      "description": "Go 后端开发规范：Uber Go Style Guide 与 Go 后端进阶规范合集"
+    }
+  ]
+}

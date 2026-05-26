@@ -1,0 +1,8 @@
+{
+  "name": "go-backend-guide",
+  "description": "Go 后端开发规范：Uber Go Style Guide + Go 后端进阶规范（context 传播、防御性编程、接口设计、设计模式、错误处理进阶、并发原语、Go 层 DB 代码）",
+  "version": "0.5.0",
+  "author": {
+    "name": "kkk"
+  }
+}
